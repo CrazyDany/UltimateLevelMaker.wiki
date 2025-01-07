@@ -46,7 +46,8 @@ To turn state functions on and off, you just need to add or remove its call in t
 If you want to add your own behavior function, just write it and call it in _physic_procces
 For example:
 
-![example code](https://carbon.now.sh/?bg=rgba%2874%2C144%2C226%2C1%29&t=one-dark&wt=none&l=auto&width=680&ds=false&dsyoff=20px&dsblur=68px&wc=true&wa=true&pv=56px&ph=56px&ln=false&fl=1&fm=Fira+Code&fs=14px&lh=152%25&si=false&es=2x&wm=false&code=func%2520_physic_procces%28delta%29%253A%250A%2520%2520handle_dash%28delta%29%250A%2520%2520%252F%252F...%250A%250Afunc%2520handle_dash%28delta%253A%2520float%29%253A%250A%2520%2520if%2520Input.is_action_just_pressed%28%2522Dash%2522%29%253A%250A%2520%2520%2520%2520velocity.x%2520%252B%253D%2520dash_speed*delta%250A%2520%252F%252F...)
+![image](https://github.com/user-attachments/assets/86e8a30c-d6f7-45b8-a460-ebf3f318671f)
+
 
 _This is just an example of code without variable declaration and much more! Don't think that the code will just add dash if you put it in_
 
