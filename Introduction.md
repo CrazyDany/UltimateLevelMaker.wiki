@@ -1,4 +1,4 @@
-UltimateLevelMaker - is the spiritual successor to Mario Maker, which is actually a PC port, and due to copyright issues, with a new characters. 
+UltimateLevelMaker - is a game, inspired by Super Mario Maker series, which is actually a PC port of Super Mario Maker 2, and due to copyright issues, with a new characters and sprites, but with the same functionality. 
 
 The engine provides functionality for both creating levels without programming, as was the case in Mario Maker, and creating **MODIFICATIONS** and **ADDONS** that allow you to add your own content to the framework and levels. Addons and modifications are not built into the engine, but into the level, which means you don't have to worry about whether you have all the addons downloaded, they are simply built into the level itself.
 
